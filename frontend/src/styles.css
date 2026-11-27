@@ -1,0 +1,200 @@
+/* ==========================================================================
+   style.css — sirf appearance. Koi logic yahan nahi hai.
+   ========================================================================== */
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f4f6f9;
+  color: #1f2937;
+  margin: 0;
+  padding: 0 0 60px 0;
+}
+
+.app-header {
+  background: #1f3864;
+  color: white;
+  padding: 28px 24px 20px;
+  text-align: center;
+}
+
+.app-header h1 { margin: 0 0 6px; font-size: 1.6rem; }
+.subtitle { margin: 0 0 12px; opacity: 0.85; font-size: 0.95rem; }
+
+.status-pill {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.status-checking { background: #6b7280; color: white; }
+.status-ok        { background: #16a34a; color: white; }
+.status-error     { background: #dc2626; color: white; }
+
+main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #1f3864;
+  font-size: 1.15rem;
+  border-bottom: 2px solid #2e75b6;
+  padding-bottom: 8px;
+}
+
+textarea, input[type="text"] {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.checkbox-label {
+  font-size: 0.88rem;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 18px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.btn-primary   { background: #2e75b6; color: white; }
+.btn-primary:hover { background: #245a8f; }
+
+.btn-secondary { background: #e5e7eb; color: #1f2937; }
+.btn-secondary:hover { background: #d1d5db; }
+
+.btn-danger    { background: #fff; color: #dc2626; border: 1px solid #dc2626; }
+.btn-danger:hover { background: #fee2e2; }
+
+.btn-small { padding: 5px 12px; font-size: 0.82rem; }
+.btn-approve { background: #16a34a; color: white; }
+.btn-reject  { background: #dc2626; color: white; }
+.btn-save    { background: #6b7280; color: white; }
+
+.mode-label { font-size: 0.85rem; color: #6b7280; margin-top: 6px; }
+.error-text { color: #dc2626; font-size: 0.88rem; }
+.hint-text  { color: #6b7280; font-size: 0.88rem; margin-top: -6px; }
+.empty-hint { color: #9ca3af; font-style: italic; }
+
+/* ----- Task card ----- */
+.task-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+.task-card.status-approved { border-left: 5px solid #16a34a; }
+.task-card.status-rejected { border-left: 5px solid #dc2626; opacity: 0.7; }
+.task-card.status-pending  { border-left: 5px solid #f59e0b; }
+
+.task-card .field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 10px 0;
+}
+.task-card label {
+  font-size: 0.78rem;
+  color: #6b7280;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 3px;
+}
+.task-card select { width: 100%; padding: 9px; border-radius: 6px; border: 1px solid #d1d5db; }
+
+.validation-ok  { color: #16a34a; font-size: 0.85rem; }
+.validation-bad { color: #dc2626; font-size: 0.85rem; }
+
+.status-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.status-tag.pending  { background: #fef3c7; color: #92400e; }
+.status-tag.approved { background: #dcfce7; color: #166534; }
+.status-tag.rejected { background: #fee2e2; color: #991b1b; }
+
+.json-box {
+  background: #0f172a;
+  color: #a5f3fc;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.82rem;
+  white-space: pre-wrap;
+}
+
+.dispatch-row {
+  border-top: 1px solid #f0f0f0;
+  padding: 12px 0;
+}
+.dispatch-result {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  margin-top: 8px;
+}
+
+.audit-line {
+  font-size: 0.85rem;
+  font-family: "Courier New", monospace;
+  color: #374151;
+  padding: 3px 0;
+}
+
+/* Login ke baad aur pehle sections ko chhupane ke liye */
+[hidden] { display: none !important; }
+
+/* ---- React version ke extra styles ---- */
+.center { text-align: center; }
+.user-bar { display: flex; gap: 12px; align-items: center; justify-content: center; margin-top: 8px; }
+.status-ok { background: #16a34a; color: #fff; }
+.status-error { background: #dc2626; color: #fff; }
+.ok-text { color: #15803d; font-size: 0.85rem; }
+.task-card { border: 1px solid #e5e7eb; border-left: 4px solid #9ca3af; border-radius: 8px; padding: 14px; margin-bottom: 14px; }
+.task-approved { border-left-color: #16a34a; }
+.task-rejected { border-left-color: #dc2626; opacity: 0.7; }
+.task-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.badge { font-size: 0.7rem; padding: 2px 8px; border-radius: 999px; background: #e5e7eb; }
+.task-approved .badge { background: #dcfce7; color: #166534; }
+.task-rejected .badge { background: #fee2e2; color: #991b1b; }
+.dispatch-box { margin-top: 12px; border-top: 1px dashed #d1d5db; padding-top: 10px; }
+.result-box { margin-top: 10px; padding: 10px; background: #f0fdf4; border-radius: 6px; }
+.audit-box { white-space: pre-wrap; }
